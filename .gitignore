@@ -1,0 +1,11 @@
+# Maven build output
+**/target/
+
+# Runtime Diffie-Hellman / DES key exchange files
+**/data_lab4/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+nbactions.xml
