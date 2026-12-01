@@ -9,3 +9,6 @@
 *.iml
 .vscode/
 nbactions.xml
+
+# Test verification files
+LAB4_DHSocket/src/test/java/week_04/
